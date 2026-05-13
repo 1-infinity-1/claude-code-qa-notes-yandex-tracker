@@ -1,0 +1,19 @@
+# Per-project state — may contain task data, never commit
+.claude/state/
+
+# Local secrets
+.env
+.env.local
+*.tracker-token
+
+# Personal Claude settings (if anyone drops one in the repo by mistake)
+settings.json
+!settings.example.json
+
+# OS
+.DS_Store
+Thumbs.db
+/.idea/.gitignore
+/.idea/claude-code-qa-notes-yandex-tracker.iml
+/.idea/modules.xml
+/.idea/vcs.xml
