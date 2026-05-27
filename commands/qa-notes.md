@@ -147,6 +147,8 @@ git log --oneline --decorate --no-merges <base>..HEAD
 - <Если технических деталей нет — написать: "Не требуется".>
 
 {% endcut %}
+
+`#qa-notes-auto-llm-agent`
 ```
 
 ### 7. Сохрани результат
